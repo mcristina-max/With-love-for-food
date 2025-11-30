@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>With Love for Food – Home</title>
+    <style>
+        :root {
+            --brazil-green: #009739;
+            --brazil-yellow: #ffdf00;
+            --brazil-blue: #002776;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(circle at top left, #ffffff 0, #f5f5f5 40%, #ececec 100%);
+            color: #222;
+        }
+        header {
+            background: linear-gradient(135deg, var(--brazil-green), var(--brazil-blue));
+            color: white;
+            padding: 40px 20px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        header::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 223, 0, 0.6);
+            top: -80px;
+            right: -60px;
+            opacity: 0.5;
+        }
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 0;
+            font-size: 1rem;
+            font-weight: 400;
+        }
+        nav {
+            background: var(--brazil-yellow);
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        nav a {
+            text-decoration: none;
+            font-weight: 600;
+            color: var(--brazil-blue);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.06em;
+        }
+        nav a:hover { text-decoration: underline; }
+        main {
+            max-width: 1100px;
+            margin: 30px auto 50px;
+            padding: 0 16px;
+            display: grid;
+            grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+            gap: 24px;
+        }
+        @media (max-width: 800px) {
+            main { grid-template-columns: 1fr; }
+        }
+        .hero-card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px 22px;
+            box-shadow: 0 14px 32px rgba(0,0,0,0.09);
+            border-top: 6px solid var(--brazil-green);
+        }
+        .hero-card h2 {
+            margin-top: 0;
+            font-size: 1.7rem;
+            font-weight: 700;
+        }
+        .hero-card p {
+            line-height: 1.6;
+            margin: 0 0 10px;
+            font-weight: 400;
+        }
+        .tags {
+            margin-top: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag {
+            font-size: 0.8rem;
+            padding: 5px 11px;
+            border-radius: 999px;
+            background: rgba(0,151,57,0.08);
+            color: var(--brazil-green);
+            border: 1px solid rgba(0,151,57,0.4);
+        }
+        .side-card {
+            background: linear-gradient(145deg, #ffffff, #fffdf3);
+            border-radius: 20px;
+            padding: 18px 18px 20px;
+            box-shadow: 0 10px 26px rgba(0,0,0,0.08);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+        .side-card h3 {
+            margin-top: 0;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 14px;
+        }
+        .badge {
+            font-size: 0.8rem;
+            padding: 4px 8px;
+            border-radius: 8px;
+            background: rgba(255, 223, 0, 0.15);
+            border: 1px solid rgba(255, 223, 0, 0.6);
+        }
+        .cta-box {
+            margin-top: 8px;
+            padding: 12px 14px;
+            border-radius: 14px;
+            background: rgba(0, 39, 118, 0.06);
+            border: 1px dashed rgba(0, 39, 118, 0.4);
+            font-size: 0.9rem;
+        }
+        .cta-box strong { font-weight: 700; }
+        footer {
+            background: var(--brazil-blue);
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>With Love for Food</h1>
+        <p>Brazilian-inspired street food, served at Dappermarkt with a big smile.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <section class="hero-card">
+            <h2>Welcome!</h2>
+            <p>
+                We bring the flavours of Brazil – and a touch of Africa – straight to the market.
+                From crispy pastel and coxinha to hearty rice dishes and African jollof, everything
+                is made fresh with quality ingredients and, of course, with love for food.
+            </p>
+            <p>
+                Visit our stand <strong>“With Love for Food”</strong> at <strong>Dappermarkt</strong>,
+                discover your favourite snack, or enjoy a full meal that feels like home.
+            </p>
+            <div class="tags">
+                <span class="tag">🇧🇷 Brazilian snacks</span>
+                <span class="tag">🍗 Street food</span>
+                <span class="tag">🍚 Rice dishes</span>
+                <span class="tag">🥟 Pastel & coxinha</span>
+                <span class="tag">🎉 Catering possible</span>
+            </div>
+        </section>
+
+        <aside class="side-card">
+            <h3>Where to find us</h3>
+            <p><strong>Location:</strong> Dappermarkt</p>
+            <p>Come by, grab a snack, or take a full meal to go.</p>
+
+            <div class="badge-row">
+                <span class="badge">Freshly prepared</span>
+                <span class="badge">Colourful & hearty</span>
+                <span class="badge">Friendly atmosphere</span>
+            </div>
+
+            <div class="cta-box">
+                <p>
+                    <strong>Planning a party or event?</strong><br />
+                    We also offer catering. Check our menu and then email us to discuss your wishes:
+                    <strong>withloveforfoodbrazil@gmail.com</strong>.
+                </p>
+            </div>
+        </aside>
+    </main>
+    <footer>
+        © 2025 With Love for Food · Dappermarkt
+    </footer>
+</body>
+</html>

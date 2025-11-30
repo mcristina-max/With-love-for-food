@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>With Love for Food – Menu</title>
+    <style>
+        :root {
+            --brazil-green: #009739;
+            --brazil-yellow: #ffdf00;
+            --brazil-blue: #002776;
+            --bg-section: #fdfaf0;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #ffffff, #f3f3f3);
+            color: #222;
+        }
+        header {
+            background: linear-gradient(135deg, var(--brazil-green), var(--brazil-blue));
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 2rem;
+            font-weight: 800;
+        }
+        header p {
+            margin: 0;
+            font-size: 0.95rem;
+            font-weight: 400;
+        }
+        nav {
+            background: var(--brazil-yellow);
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+        }
+        nav a {
+            text-decoration: none;
+            font-weight: 600;
+            color: var(--brazil-blue);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.06em;
+        }
+        nav a:hover { text-decoration: underline; }
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 16px 40px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+        .menu-section {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 18px 18px 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+            border-top: 5px solid var(--brazil-green);
+        }
+        .menu-section h2 {
+            margin: 0 0 4px;
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+        .section-subtitle {
+            margin: 0 0 12px;
+            font-size: 0.9rem;
+            color: #555;
+            font-weight: 400;
+        }
+        .item {
+            margin-bottom: 10px;
+        }
+        .item h3 {
+            margin: 0;
+            font-size: 1rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+        .price {
+            font-size: 0.95rem;
+            color: var(--brazil-blue);
+            font-weight: 700;
+        }
+        .item p {
+            margin: 3px 0 0;
+            font-size: 0.9rem;
+            color: #555;
+            font-weight: 400;
+        }
+        .note {
+            margin-top: 6px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+        footer {
+            background: var(--brazil-blue);
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Menu</h1>
+        <p>Brazilian favourites & hearty rice dishes – all made with love.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <div class="menu-grid">
+            <section class="menu-section">
+                <h2>Pastel</h2>
+                <p class="section-subtitle">Crispy fried pastry with savoury fillings – €3 each</p>
+                <div class="item">
+                    <h3>Pastel de Frango <span class="price">€3</span></h3>
+                    <p>Chicken-filled fried pastry.</p>
+                </div>
+                <div class="item">
+                    <h3>Pastel de Carne <span class="price">€3</span></h3>
+                    <p>Beef-filled fried pastry.</p>
+                </div>
+                <div class="item">
+                    <h3>Pastel de Legumes <span class="price">€3</span></h3>
+                    <p>Vegetable-filled fried pastry.</p>
+                </div>
+                <div class="item">
+                    <h3>Pastel de Peixe <span class="price">€3</span></h3>
+                    <p>Fish-filled fried pastry.</p>
+                </div>
+            </section>
+
+            <section class="menu-section">
+                <h2>Coxinha & Fried Chicken</h2>
+                <p class="section-subtitle">Crispy, golden and perfect as a snack.</p>
+                <div class="item">
+                    <h3>Coxinha de Frango <span class="price">€3</span></h3>
+                    <p>Classic Brazilian chicken croquette.</p>
+                </div>
+                <div class="item">
+                    <h3>Fried Chicken <span class="price">€3</span></h3>
+                    <p>Crispy seasoned chicken pieces.</p>
+                </div>
+            </section>
+
+            <section class="menu-section">
+                <h2>Meals</h2>
+                <p class="section-subtitle">Comfort food plates – €10 per portion.</p>
+                <div class="item">
+                    <h3>Fried Rice <span class="price">€10</span></h3>
+                    <p>Fried rice with vegetables and chicken. Includes fried bananas.</p>
+                </div>
+                <div class="item">
+                    <h3>Rice with Beans <span class="price">€10</span></h3>
+                    <p>Rice with beans, vegetables and chicken. Includes fried bananas.</p>
+                </div>
+                <div class="item">
+                    <h3>African Jollof Rice <span class="price">€10</span></h3>
+                    <p>Spiced tomato-based rice with vegetables and chicken.</p>
+                </div>
+                <p class="note">Side note: fried bananas are included in the fried rice options.</p>
+            </section>
+
+            <section class="menu-section">
+                <h2>Drinks</h2>
+                <p class="section-subtitle">Refreshing drinks to complete your meal.</p>
+                <div class="item">
+                    <h3>Regular Drinks <span class="price">€2</span></h3>
+                    <p>Soft drinks and water.</p>
+                </div>
+                <div class="item">
+                    <h3>Guaraná (Brazilian Drink) <span class="price">€3</span></h3>
+                    <p>Classic Brazilian guaraná soda.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        © 2025 With Love for Food
+    </footer>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>With Love for Food – Contact</title>
+    <style>
+        :root {
+            --brazil-green: #009739;
+            --brazil-yellow: #ffdf00;
+            --brazil-blue: #002776;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(circle at top right, #ffffff 0, #f7f7f7 40%, #ececec 100%);
+            color: #222;
+        }
+        header {
+            background: linear-gradient(135deg, var(--brazil-green), var(--brazil-blue));
+            color: white;
+            padding: 40px 20px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        header::after {
+            content: "";
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 223, 0, 0.6);
+            bottom: -80px;
+            left: -60px;
+            opacity: 0.5;
+        }
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 2rem;
+            font-weight: 800;
+        }
+        header p {
+            margin: 0;
+            font-size: 0.95rem;
+            font-weight: 400;
+        }
+        nav {
+            background: var(--brazil-yellow);
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        nav a {
+            text-decoration: none;
+            font-weight: 600;
+            color: var(--brazil-blue);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.06em;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto 50px;
+            padding: 0 16px;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 22px 20px 24px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+            border-left: 6px solid var(--brazil-green);
+        }
+        .card h2 {
+            margin-top: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .card p {
+            margin: 6px 0;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+        .info-list {
+            margin: 14px 0 10px;
+            padding: 0;
+            list-style: none;
+        }
+        .info-list li {
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+        }
+        .info-label {
+            font-weight: 700;
+        }
+        .highlight-email {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(0, 39, 118, 0.06);
+            border: 1px solid rgba(0, 39, 118, 0.4);
+            font-size: 0.9rem;
+        }
+        .highlight-email a {
+            color: var(--brazil-blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .highlight-email a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            background: var(--brazil-blue);
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+        <p>Order your favourite snacks or ask about catering.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <section class="card">
+            <h2>How to Reach Us</h2>
+            <p>
+                You can place an order by sending us an email. Let us know which dishes you would like,
+                for how many people, and when you want to pick it up at the market.
+            </p>
+            <p class="highlight-email">
+                📧 Email us at:
+                <a href="mailto:withloveforfoodbrazil@gmail.com">withloveforfoodbrazil@gmail.com</a>
+            </p>
+            <ul class="info-list">
+                <li><span class="info-label">Stand name:</span> With Love for Food</li>
+                <li><span class="info-label">Location:</span> Dappermarkt</li>
+            </ul>
+            <p>
+                We also offer <strong>catering services</strong> for small gatherings, parties or events.
+                Send us an email with your ideas and we’ll happily discuss the options, menu and pricing with you.
+            </p>
+        </section>
+    </main>
+    <footer>
+        © 2025 With Love for Food · Dappermarkt
+    </footer>
+</body>
+</html>
